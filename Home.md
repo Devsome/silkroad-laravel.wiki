@@ -19,7 +19,8 @@ If you want to help me, you can buy a [Coffee](https://www.buymeacoffee.com/Mi0v
  - - Forgot Password
  - - Referral System
  - - Basic Settings
- - Char list with additional information
+ - - Char list with additional information
+ - Character page with Item information
  - Voucher System
  - Ticket System
  - Web Inventory
