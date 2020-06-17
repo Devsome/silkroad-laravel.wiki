@@ -4,11 +4,8 @@ Hello! I am the documentary around this project, how to set it up, how to change
 
 A free and open-source project for the MMORPG Silkroad Online. Feel free to create issues or contribute to that project. If you have any questions, just ask!
 
-#### Discord
+### Discord
 We now have a Discord [server](https://discord.gg/MNjY4By) for questions, feedback or chit-chat.
-
-#### Coffee ☕️
-If you want to help me, you can buy a [Coffee](https://www.buymeacoffee.com/Mi0v2sB) for me.
 
 
 # Features
