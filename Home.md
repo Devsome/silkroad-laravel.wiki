@@ -31,6 +31,7 @@ We now have a Discord [server](https://discord.gg/MNjY4By) for questions, feedba
  - News System
  - Download System
  - Ranking System
+ - PayPal Donations
  - Website is full mobile responsive
 
 #### Backend
